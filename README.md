@@ -1,2 +1,4 @@
-# app-dev
-My first repository
+# Dandadan season 2 
+Main Story : The Cursed House and Evil Eye
+The core of Season 2 is the Cursed House Arc, which reveals the dark history behind Jiji’s home—a place so haunted that three out of five exorcists who attempted to cleanse it committed suicide. The source of the curse is Evil Eye, a terrifying yokai with upturned eyes and a skeletal frame, who has been trapped in the house for decades.
+As Momo, Okarun, and Jiji investigate, they uncover that the Kito family, who own the land, have been conducting centuries-old human sacrifices to appease a legendary serpent known as the Tsuchinoko, believed to prevent volcanic eruptions. Jiji’s house was built over a sinkhole where these sacrifices occurred. The Tsuchinoko is later revealed to be a gigantic Mongolian Death Worm, a cryptid that devours the Kito family during a ritual.
